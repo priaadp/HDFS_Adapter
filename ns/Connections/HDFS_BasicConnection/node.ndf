@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Values version="2.0">
+  <value name="node_type">HDFSConnectionData</value>
+  <value name="node_subtype">unknown</value>
+  <value name="node_nsName">Connections:HDFS_BasicConnection</value>
+  <value name="node_pkg">HDFS_Adapter</value>
+  <value name="is_public">false</value>
+  <record name="HDFSConnectionData" javaclass="com.wm.util.Values">
+    <value name="description">HDFS 3.2.4. connection</value>
+    <value name="namenodeUri">hdfs://9.60.203.75:9000</value>
+    <number name="replication" type="Short">1</number>
+    <number name="blockSize" type="Long">1</number>
+    <number name="bufferSize" type="Integer">4</number>
+    <value name="connectionstate">disabled</value>
+    <value name="authType">NO_AUTH</value>
+    <value name="user">hadoop</value>
+    <value name="group">hadoop</value>
+    <value name="coreSiteFilePath"></value>
+    <value name="hdfsSiteFilePath"></value>
+  </record>
+  <value name="updateRSD">true</value>
+</Values>
